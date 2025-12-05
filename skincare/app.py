@@ -11,7 +11,7 @@ Aplikasi ini merekomendasikan produk skincare berdasarkan **tipe kulit**, **masa
 
 # Load dataset
 @st.cache_data
-def load_data(path='dataset_cbr_skincare_final.csv'):
+def load_data(path='skincare/dataset_cbr_skincare_final.csv'):
     return pd.read_csv(path)
 
 df = load_data()
@@ -63,3 +63,4 @@ with st.expander('Lihat dataset lengkap'):
 with st.expander('Tentang Metode (CBR)'):
     st.write('CBR (Case-Based Reasoning) bekerja dengan mencari kasus produk yang mirip berdasarkan atribut.')
     st.write('Kelebihan: tidak perlu retraining, mudah ditambahkan kasus baru, hasil berupa similarity yang explainable.')
+
